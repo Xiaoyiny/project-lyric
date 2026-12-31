@@ -22,7 +22,7 @@
 # 后续准备提交其他目录时，取消对应行注释即可：
 !/EOYM/2026/*2026 End of the Year Mix.lrc
 
-# !/ASOT-YM/2026/*A State of Trance Year Mix 2026 (Mixed by Armin van Buuren).lrc
+!/ASOT-YM/2026/*A State of Trance Year Mix 2026 (Mixed by Armin van Buuren).lrc
 
 # ============================================================
 # 3. 安全兜底：即使放行目录，也始终屏蔽音频与临时工作文件
